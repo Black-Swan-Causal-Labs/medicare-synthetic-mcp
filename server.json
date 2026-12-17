@@ -1,6 +1,6 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.Black-Swan-Causal-Labs/medicare-synthetic-mcp",
+  "name": "com.blackswancausallabs/medicare-synthetic-mcp",
   "title": "Synthetic Medicare MCP",
   "description": "Explore synthetic CMS claims, missingness and cohorts. Requires local Sample 1 setup.",
   "version": "2.2.0",

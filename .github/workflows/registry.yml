@@ -1,4 +1,4 @@
-name: Publish Synthetic Medicare MCP
+name: Build Synthetic Medicare MCP release
 on:
   push:
     branches: [main]
@@ -10,7 +10,6 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       contents: write
-      id-token: write
     steps:
       - uses: actions/checkout@v6
         with:
@@ -32,15 +31,3 @@ jobs:
           gh release download "$tag" -p medicare-synthetic.mcpb -D "$RUNNER_TEMP"
           cmp medicare-synthetic.mcpb "$RUNNER_TEMP/medicare-synthetic.mcpb"
           gh release upload "$tag" server.json --clobber
-      - uses: sigstore/cosign-installer@6f9f17788090df1f26f669e9d70d6ae9567deba6
-      - name: Authenticate and publish to the official MCP Registry
-        run: |
-          version=v1.8.28
-          archive=mcp-publisher_linux_amd64.tar.gz
-          url="https://github.com/modelcontextprotocol/registry/releases/download/$version/$archive"
-          curl -fsSLO "$url"
-          curl -fsSLO "$url.sigstore.json"
-          cosign verify-blob --bundle "$archive.sigstore.json" --certificate-identity "https://github.com/modelcontextprotocol/registry/.github/workflows/release.yml@refs/tags/$version" --certificate-oidc-issuer "https://token.actions.githubusercontent.com" "$archive"
-          tar xzf "$archive" mcp-publisher
-          ./mcp-publisher login github-oidc
-          ./mcp-publisher publish
