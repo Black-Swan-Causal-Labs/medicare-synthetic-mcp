@@ -12,7 +12,7 @@ jobs:
       contents: write
       id-token: write
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
         with:
           persist-credentials: false
       - name: Verify reproducible bundle
@@ -31,6 +31,7 @@ jobs:
           fi
           gh release download "$tag" -p medicare-synthetic.mcpb -D "$RUNNER_TEMP"
           cmp medicare-synthetic.mcpb "$RUNNER_TEMP/medicare-synthetic.mcpb"
+          gh release upload "$tag" server.json --clobber
       - uses: sigstore/cosign-installer@6f9f17788090df1f26f669e9d70d6ae9567deba6
       - name: Authenticate and publish to the official MCP Registry
         run: |
