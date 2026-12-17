@@ -1,0 +1,11 @@
+{
+  "manifest_version": "0.4",
+  "name": "medicare-synthetic-mcp",
+  "display_name": "Synthetic Medicare MCP",
+  "version": "2.2.0",
+  "description": "Explore CMS synthetic claims after preparing Sample 1 in ~/medicare-synthetic-mcp with setup.sh.",
+  "author": {"name":"Black Swan Causal Labs"},
+  "homepage":"https://github.com/Black-Swan-Causal-Labs/medicare-synthetic-mcp",
+  "license":"MIT",
+  "server":{"type":"uv","entry_point":"server.py"}
+}

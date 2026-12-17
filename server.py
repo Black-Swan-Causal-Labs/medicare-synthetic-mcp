@@ -4,7 +4,12 @@ import json, duckdb, re
 from pathlib import Path
 import os
 
-os.chdir(Path(__file__).resolve().parent)
+project = Path(__file__).resolve().parent
+if not (project / "setup.sh").exists():
+    project = Path(os.environ.get("MEDICARE_SYNTHETIC_HOME", Path.home() / "medicare-synthetic-mcp"))
+    if not (project / "prepared" / "manifest.json").is_file():
+        raise SystemExit("Prepare Sample 1 first using setup.sh in ~/medicare-synthetic-mcp.")
+os.chdir(project)
 from mcp.server.fastmcp import FastMCP
 from mcp.types import ToolAnnotations
 from functools import lru_cache

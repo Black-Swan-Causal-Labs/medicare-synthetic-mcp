@@ -58,3 +58,9 @@ The server reads local files. Your MCP client may share prompts and aggregate to
 ## License
 
 [MIT](LICENSE) applies to the code. Obtain the synthetic data directly from CMS.
+
+## MCP bundle
+
+For hosts with MCPB 0.4 and uv support, run steps 1–3 above from your home directory so the prepared project is at `~/medicare-synthetic-mcp`. Install the release's `medicare-synthetic.mcpb` instead of adding the manual client entry. For a different prepared project location, set `MEDICARE_SYNTHETIC_HOME` to its absolute path in the host environment. The bundle contains no claims and does not download CMS data. Avoid enabling two copies in one client.
+
+Run `python3 bundle.py` to rebuild the archive and its registry metadata. Compare the archive digest with the SHA-256 value in `server.json`.
