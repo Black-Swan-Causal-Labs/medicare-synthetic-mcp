@@ -1,0 +1,242 @@
+[
+  {
+    "warning": "Synthetic CMS DE-SynPUF Sample 1 only. Counts test code definitions and cannot estimate actual disease frequency or study recruitment.",
+    "match_notes": [],
+    "codes": [
+      "35800",
+      "35801"
+    ],
+    "gap_days": 30,
+    "minimum_age": 0,
+    "include_carrier": true,
+    "definition": "Numbered ICD-9 diagnosis slots. Distinct 2008\u201310 claim starts. First match, second distinct date, then earliest date at least gap_days after first. Age at first using 2008 summary. Zero age threshold includes unknown ages.",
+    "limitations": "Calendar room is not continuous enrollment or survival. No clinical validation. No severity score evaluated.",
+    "excluded_date_rows": 0,
+    "cohorts": {
+      "first_dt": {
+        "people": 1411,
+        "median_age_at_first": 74.0,
+        "age65plus": 1196,
+        "missing_age": 0,
+        "missing_sex": 0,
+        "calendar_room_90days": 1372
+      },
+      "second_dt": {
+        "people": 18,
+        "median_age_at_first": 77.0,
+        "age65plus": 15,
+        "missing_age": 0,
+        "missing_sex": 0,
+        "calendar_room_90days": 18
+      },
+      "confirm_dt": {
+        "people": 17,
+        "median_age_at_first": 77.0,
+        "age65plus": 14,
+        "missing_age": 0,
+        "missing_sex": 0,
+        "calendar_room_90days": 17
+      }
+    }
+  },
+  {
+    "warning": "Synthetic CMS DE-SynPUF Sample 1 only. Counts test code definitions and cannot estimate actual disease frequency or study recruitment.",
+    "match_notes": [],
+    "codes": [
+      "35800",
+      "35801"
+    ],
+    "gap_days": 30,
+    "minimum_age": 65,
+    "include_carrier": true,
+    "definition": "Numbered ICD-9 diagnosis slots. Distinct 2008\u201310 claim starts. First match, second distinct date, then earliest date at least gap_days after first. Age at first using 2008 summary. Zero age threshold includes unknown ages.",
+    "limitations": "Calendar room is not continuous enrollment or survival. No clinical validation. No severity score evaluated.",
+    "excluded_date_rows": 0,
+    "cohorts": {
+      "first_dt": {
+        "people": 1196,
+        "median_age_at_first": 76.0,
+        "age65plus": 1196,
+        "missing_age": 0,
+        "missing_sex": 0,
+        "calendar_room_90days": 1160
+      },
+      "second_dt": {
+        "people": 15,
+        "median_age_at_first": 81.0,
+        "age65plus": 15,
+        "missing_age": 0,
+        "missing_sex": 0,
+        "calendar_room_90days": 15
+      },
+      "confirm_dt": {
+        "people": 14,
+        "median_age_at_first": 81.0,
+        "age65plus": 14,
+        "missing_age": 0,
+        "missing_sex": 0,
+        "calendar_room_90days": 14
+      }
+    }
+  },
+  {
+    "warning": "Synthetic CMS DE-SynPUF Sample 1 only. Counts test code definitions and cannot estimate actual disease frequency or study recruitment.",
+    "match_notes": [
+      "second_dt: zero eligible beneficiaries under this rule. Check sources, dates, age and spacing.",
+      "confirm_dt: zero eligible beneficiaries under this rule. Check sources, dates, age and spacing."
+    ],
+    "codes": [
+      "35800",
+      "35801"
+    ],
+    "gap_days": 30,
+    "minimum_age": 0,
+    "include_carrier": false,
+    "definition": "Numbered ICD-9 diagnosis slots. Distinct 2008\u201310 claim starts. First match, second distinct date, then earliest date at least gap_days after first. Age at first using 2008 summary. Zero age threshold includes unknown ages.",
+    "limitations": "Calendar room is not continuous enrollment or survival. No clinical validation. No severity score evaluated.",
+    "excluded_date_rows": 0,
+    "cohorts": {
+      "first_dt": {
+        "people": 341,
+        "median_age_at_first": 75.0,
+        "age65plus": 298,
+        "missing_age": 0,
+        "missing_sex": 0,
+        "calendar_room_90days": 329
+      },
+      "second_dt": {
+        "people": 0,
+        "median_age_at_first": null,
+        "age65plus": 0,
+        "missing_age": 0,
+        "missing_sex": 0,
+        "calendar_room_90days": 0
+      },
+      "confirm_dt": {
+        "people": 0,
+        "median_age_at_first": null,
+        "age65plus": 0,
+        "missing_age": 0,
+        "missing_sex": 0,
+        "calendar_room_90days": 0
+      }
+    }
+  },
+  {
+    "warning": "Synthetic CMS DE-SynPUF Sample 1 only. Counts test code definitions and cannot estimate actual disease frequency or study recruitment.",
+    "match_notes": [],
+    "codes": [
+      "42731"
+    ],
+    "gap_days": 30,
+    "minimum_age": 0,
+    "include_carrier": true,
+    "definition": "Numbered ICD-9 diagnosis slots. Distinct 2008\u201310 claim starts. First match, second distinct date, then earliest date at least gap_days after first. Age at first using 2008 summary. Zero age threshold includes unknown ages.",
+    "limitations": "Calendar room is not continuous enrollment or survival. No clinical validation. No severity score evaluated.",
+    "excluded_date_rows": 46,
+    "cohorts": {
+      "first_dt": {
+        "people": 53069,
+        "median_age_at_first": 74.0,
+        "age65plus": 44252,
+        "missing_age": 0,
+        "missing_sex": 0,
+        "calendar_room_90days": 52065
+      },
+      "second_dt": {
+        "people": 28506,
+        "median_age_at_first": 74.0,
+        "age65plus": 23686,
+        "missing_age": 0,
+        "missing_sex": 0,
+        "calendar_room_90days": 27593
+      },
+      "confirm_dt": {
+        "people": 27608,
+        "median_age_at_first": 74.0,
+        "age65plus": 22945,
+        "missing_age": 0,
+        "missing_sex": 0,
+        "calendar_room_90days": 26684
+      }
+    }
+  },
+  {
+    "warning": "Synthetic CMS DE-SynPUF Sample 1 only. Counts test code definitions and cannot estimate actual disease frequency or study recruitment.",
+    "match_notes": [],
+    "codes": [
+      "340"
+    ],
+    "gap_days": 30,
+    "minimum_age": 0,
+    "include_carrier": true,
+    "definition": "Numbered ICD-9 diagnosis slots. Distinct 2008\u201310 claim starts. First match, second distinct date, then earliest date at least gap_days after first. Age at first using 2008 summary. Zero age threshold includes unknown ages.",
+    "limitations": "Calendar room is not continuous enrollment or survival. No clinical validation. No severity score evaluated.",
+    "excluded_date_rows": 4,
+    "cohorts": {
+      "first_dt": {
+        "people": 6583,
+        "median_age_at_first": 73.0,
+        "age65plus": 5313,
+        "missing_age": 0,
+        "missing_sex": 0,
+        "calendar_room_90days": 6411
+      },
+      "second_dt": {
+        "people": 987,
+        "median_age_at_first": 73.0,
+        "age65plus": 771,
+        "missing_age": 0,
+        "missing_sex": 0,
+        "calendar_room_90days": 931
+      },
+      "confirm_dt": {
+        "people": 915,
+        "median_age_at_first": 73.0,
+        "age65plus": 713,
+        "missing_age": 0,
+        "missing_sex": 0,
+        "calendar_room_90days": 863
+      }
+    }
+  },
+  {
+    "warning": "Synthetic CMS DE-SynPUF Sample 1 only. Counts test code definitions and cannot estimate actual disease frequency or study recruitment.",
+    "match_notes": [],
+    "codes": [
+      "25000"
+    ],
+    "gap_days": 30,
+    "minimum_age": 0,
+    "include_carrier": true,
+    "definition": "Numbered ICD-9 diagnosis slots. Distinct 2008\u201310 claim starts. First match, second distinct date, then earliest date at least gap_days after first. Age at first using 2008 summary. Zero age threshold includes unknown ages.",
+    "limitations": "Calendar room is not continuous enrollment or survival. No clinical validation. No severity score evaluated.",
+    "excluded_date_rows": 53,
+    "cohorts": {
+      "first_dt": {
+        "people": 70351,
+        "median_age_at_first": 73.0,
+        "age65plus": 58251,
+        "missing_age": 0,
+        "missing_sex": 0,
+        "calendar_room_90days": 69478
+      },
+      "second_dt": {
+        "people": 49920,
+        "median_age_at_first": 73.0,
+        "age65plus": 41242,
+        "missing_age": 0,
+        "missing_sex": 0,
+        "calendar_room_90days": 48773
+      },
+      "confirm_dt": {
+        "people": 48837,
+        "median_age_at_first": 73.0,
+        "age65plus": 40341,
+        "missing_age": 0,
+        "missing_sex": 0,
+        "calendar_room_90days": 47655
+      }
+    }
+  }
+]

@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.py[cod]
+.env*
+.DS_Store
+prepared/
+raw/
+upload/
+*.csv
+*.zip
+*.parquet*
+*.duckdb*
+/profile.json
+/verified.json
+desktop-entry.json
+backup*/
+*.log

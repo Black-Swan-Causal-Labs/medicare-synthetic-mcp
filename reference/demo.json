@@ -1,0 +1,13 @@
+{
+  "warning": "Synthetic CMS DE-SynPUF Sample 1 only. Counts test code definitions and cannot estimate actual disease frequency or study recruitment.",
+  "codes": [
+    "35800",
+    "35801"
+  ],
+  "definition": "Numbered diagnosis fields only. Distinct CLM_FROM_DT dates across inpatient, outpatient and carrier. All ages, no enrollment restriction. Screening only.",
+  "matching_rows": 1432,
+  "excluded_date_rows": 0,
+  "without_carrier": 341,
+  "one_or_more": 1411,
+  "two_or_more": 18
+}
