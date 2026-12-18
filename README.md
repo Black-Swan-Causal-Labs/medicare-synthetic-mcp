@@ -1,5 +1,7 @@
 # Synthetic Medicare MCP
 
+[![DOI: 10.5281/zenodo.25368566](https://zenodo.org/badge/DOI/10.5281/zenodo.25368566.svg)](https://doi.org/10.5281/zenodo.25368566)
+
 **Black Swan Causal Labs · Research preview · v2.2**
 
 Who makes it into the cohort when you require a second diagnosis date? This local Model Context Protocol server uses DuckDB to answer that question with CMS DE-SynPUF Sample 1 (2008–2010). Four read-only tools return aggregates. The repository includes code and aggregate benchmarks only.
