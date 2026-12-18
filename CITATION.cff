@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: >-
+  Please cite this software if you use it in your research. Please also cite
+  the CMS Medicare Claims Synthetic Public Use Files (DE-SynPUF), Sample 1,
+  2008–2010.
+type: software
+title: "Synthetic Medicare MCP Server (research preview)"
+authors:
+  - family-names: "Diaz-Decaro"
+    given-names: "John"
+    affiliation: "Black Swan Causal Labs"
+    orcid: "https://orcid.org/0000-0001-6487-2113"
+version: "2.2.0"
+license: MIT
+repository-code: "https://github.com/Black-Swan-Causal-Labs/medicare-synthetic-mcp"
+abstract: >-
+  This local Model Context Protocol server uses DuckDB to compare cohort
+  definitions and explore missingness in synthetic Medicare claims. It returns
+  aggregate results from CMS DE-SynPUF Sample 1 (2008–2010). The archive
+  contains code and aggregate benchmarks. Users obtain synthetic data
+  separately from CMS. Results cannot establish prevalence or treatment
+  effects in Medicare populations. This research preview is independent of
+  CMS.
+keywords:
+  - synthetic data
+  - Medicare
+  - DE-SynPUF
+  - cohort feasibility
+  - Model Context Protocol
